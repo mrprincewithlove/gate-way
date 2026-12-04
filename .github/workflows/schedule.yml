@@ -3,7 +3,8 @@ name: Update VPNGate Data
 on:
   schedule:
     # Runs every 30 minutes
-    - cron: "*/30 * * * *"
+    #- cron: "*/30 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
